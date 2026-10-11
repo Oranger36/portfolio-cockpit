@@ -1,0 +1,32 @@
+{
+ "generated_at": "2026-12-07T00:38:07",
+ "rule": "每月 30 号记录一个点",
+ "points": [
+  {
+   "month": "2026-10",
+   "date": "2026-10-25",
+   "recorded": "2026-10-31",
+   "net_worth_hkd": 847034.01,
+   "alloc_base_hkd": 660612.85,
+   "mpf_hkd": 186421.16,
+   "rmb_hkd": 44394.43,
+   "hkd_hkd": 260514.07,
+   "usd_hkd": 355704.35,
+   "cash_hkd": 171425.36,
+   "liabilities_hkd": 30496.43
+  },
+  {
+   "month": "2026-11",
+   "date": "2026-10-25",
+   "recorded": "2026-11-30",
+   "net_worth_hkd": 753780.7,
+   "alloc_base_hkd": 567359.54,
+   "mpf_hkd": 186421.16,
+   "rmb_hkd": 44300.21,
+   "hkd_hkd": 157838.15,
+   "usd_hkd": 365221.19,
+   "cash_hkd": 65212.57,
+   "liabilities_hkd": 30462.27
+  }
+ ]
+}
