@@ -1,0 +1,94 @@
+{
+ "_note": "你手输的目标。脚本只在文件缺失时初始化, 之后绝不覆盖。改完下次抓数即生效。",
+ "updated_at": "2026-12-01T00:00:00",
+ "bucket_targets": {
+ "core": 50,
+ "defense": 15,
+ "attack": 15,
+ "lever": 10
+ },
+ "market_targets": {
+  "china": 15,
+  "us": 80,
+  "crypto": 5
+ },
+ "discipline": {
+  "single_position_max_x_nav": 3.0,
+  "total_exposure_max_x_nav": 2.0,
+  "ai_theme_max_nav_pct": 70.0,
+  "cash_floor_nav_pct": 3.0,
+  "min_trade_hkd": 10000
+ },
+ "positions": {
+  "ibkr:DRAM": {
+   "bucket": "attack",
+   "side": "right",
+   "add_trigger": "个股走出来"
+  },
+  "ibkr:IB01": {
+   "bucket": "cash",
+   "side": "left"
+  },
+  "csci:DRAM": {
+   "bucket": "attack",
+   "side": "right",
+   "add_trigger": "个股走出来"
+  },
+  "csci:IB01": {
+   "bucket": "defense",
+   "side": "left"
+  },
+  "csci:SOXX": {
+   "side": "right",
+   "add_trigger": "板块走出来（费半）"
+  },
+  "hl:SNDK": {
+   "side": "right",
+   "target_weight_nav": 0,
+   "add_trigger": "板块走出来（存储/AI 硬件）"
+  },
+  "hl:GOOGL": {
+   "side": "right",
+   "add_trigger": "宏观走出来"
+  },
+  "hl:BABA": {
+   "side": "left",
+   "add_trigger": "左侧：分批建（预期÷2）"
+  },
+  "hl:BTC": {
+   "side": "right",
+   "add_trigger": "宏观走出来（流动性）"
+  },
+  "csci:2801.HK": {
+   "side": "left",
+   "add_trigger": "左侧：分批建（预期÷2）"
+  },
+  "csci:QQQ": {
+   "side": "right",
+   "add_trigger": "右侧：趋势确认后加"
+  },
+  "csci:3433.HK": {
+   "side": "left",
+   "add_trigger": "左侧：分批建（预期÷2）"
+  },
+  "csci:3437.HK": {
+   "side": "left",
+   "add_trigger": "左侧：分批建（预期÷2）"
+  },
+  "csci:2840.HK": {
+   "side": "left",
+   "add_trigger": "左侧：分批建（预期÷2）"
+  },
+  "csci:XLU": {
+   "side": "left",
+   "add_trigger": "左侧：分批建（预期÷2）"
+  },
+  "hl:ETH-STAKED": {
+   "side": "right"
+  }
+ },
+ "networth": {
+  "usd_monthly_cap_usd": 2500.0,
+  "note_usd_cap": "美股/IBKR 每月投入上限 US$2,500（用户 2026-10-13）"
+ }
+}
